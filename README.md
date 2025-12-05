@@ -61,6 +61,4 @@ Form validation, exception handling, and session management
 
 You can add screenshots here for better presentation.
 
-🔗 GitHub Repository
-
-Add your repository URL here once you upload.
+🔗 GitHub https://github.com/Manjunath1063/Student-Management-System-Mini-Project
