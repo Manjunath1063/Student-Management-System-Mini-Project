@@ -57,8 +57,4 @@ Applying MVC in Java web applications
 
 Form validation, exception handling, and session management
 
-📎 Screenshots (Optional)
-
-You can add screenshots here for better presentation.
-
 🔗 GitHub https://github.com/Manjunath1063/Student-Management-System-Mini-Project
