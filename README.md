@@ -1,4 +1,4 @@
-Student Management System (Mini Project)
+Student Management System
 
 A Java-based mini project built using JDBC, Servlets, JSP, and MySQL to manage student records through a simple and intuitive web interface.
 
